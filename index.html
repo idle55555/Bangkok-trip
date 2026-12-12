@@ -5,7 +5,7 @@
 *{box-sizing:border-box}body{margin:0;background:#EEF4F3;color:#1d2b3a;font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
 .w{max-width:560px;margin:auto;padding:12px}h1{font-size:22px;margin:8px 0;color:var(--b);text-align:center}h2{font-size:18px;color:var(--b);margin:14px 0 4px}
 .c{background:#fff;border:1.5px solid var(--b);border-radius:16px;padding:12px;margin:10px 0}
-.s{background:#DCEEF7}.f{background:#FCEFCF}.b{background:#F9DCE3}.m{background:#DDEEE9}.h{background:#F3F4F6}
+.s{background:#DCEEF7}.f{background:#FCEFCF}.b{background:#F9DCE3}.m{background:#DDEEE9}.h,.n{background:#F3F4F6}
 .nv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
 button,.bt{font:700 16px inherit;font-family:inherit;min-height:44px;padding:6px 14px;border:1.5px solid var(--b);border-radius:16px;background:#fff;color:var(--b);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}
 .nv button{min-height:64px}.on{background:#35588A!important;color:#fff!important;border:1.5px solid var(--b)!important;border-radius:16px}
@@ -38,13 +38,14 @@ const SW2={t:"5 個打卡點（建議順序）",r:1,f:"街頭壁畫與招牌在 
 const CU={t:"朱拉隆功店家與甜點",r:1,f:"Jeh O Chula、Nueng Nom Nua 用 QueQ 取號（需人或手機在一定範圍內才能送出）；店家位置請以 Google 地圖與現場為準",l:[["陳瑞興鴨肉麵（必比登）", "10:30–19:30", "649 Banthat Thong Rd Wang Mai Pathum Wan Bangkok 10330"], ["Jeh O Chula 媽媽麵（必比登）", "QueQ 取號・約 16:00–00:00(網路資料)", "Jeh O Chula 113 Charat Mueang Alley Bangkok"], ["Everyday Thai Tea 總店", "Soi Chulalongkorn 12", "Everyday Thai Tea 13 Soi Chulalongkorn 12 Bangkok"], ["HAAB 炭火奶油雞蛋糕", "Banthat Thong Rd 995–997・約 15:00–00:00(網路資料)", "HAAB Banthat Thong Road 995-997 Bangkok"], ["Nueng Nom Nua 牛奶小子炭烤吐司", "QueQ 取號・約 16:00–01:00(網路資料)", "Nueng Nom Nua 1471 Banthat Thong Rd Bangkok"], ["Louis vanich 蒜香牛肉", "", "Louis Vanich 1642 Banthat Thong Rd Bangkok"]]};
 const H="Jasmine Resort Hotel Bangkok BTS Phra Khanong",TX="Taoyuan Airport Terminal 2",
 FL=[["去程","JX741","星宇航空","桃園 TPE T2","09:50","曼谷 BKK 素萬那普","12:55","約 4 小時 05 分","12/19"],["回程","JX746","星宇航空","曼谷 BKK 素萬那普","17:40","桃園 TPE T2","22:30","約 3 小時 50 分","12/23"]],
-D=[{d:"12/19",w:"六",t:"曼谷我們來了",wx:[32,23,10],o:"輕薄透氣衣物，機上帶薄外套",r:"以 MuvMi 代步；按摩與美甲皆室內，行程不變。",s:[
-["h","09:50","桃園 T2 起飛","星宇 JX741・07:00 星宇櫃台集合",TX,"","",0],
-["h","12:55","抵達素萬那普機場","B1兌換 BTS 兔子卡、換泰銖","Suvarnabhumi Airport","","",0],
+D=[{d:"12/19",w:"六",t:"曼谷我們來了",wx:[32,23,10],o:"輕薄透氣衣物，機上帶薄外套",r:"原行程備案：<br>晚餐 Phed Mark 打拋豬肉飯 10:00–19:00（備案 TamTam Restaurant 10:00–22:00） <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Phed Mark Sukhumvit Bangkok}'>地圖</a><br>美甲 Nail it! Tokyo 10:00–21:00（BTS E7 Ekkamai 站內） <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Nail it Tokyo Ekkamai BTS Bangkok}'>地圖</a><br>按摩 Health Land（Ekkamai）9:00–23:00・可預約 MuvMi 電動嘟嘟車 <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Health Land Ekkamai Bangkok}'>地圖</a>",s:[
+["h","09:50","桃園 T2 起飛","星宇 JX741・07:30 星宇櫃台集合",TX,"","",0],
+["h","12:55","抵達素萬那普機場","B1 兌換 BTS 兔子卡、換泰銖","Suvarnabhumi Airport","","",0],
 ["h","16:30","飯店 Check in","Jasmine Resort Hotel・14:00 入住・含早餐",H,"","B1 搭 ARL A1→終點 A8 Phaya Thai，轉 BTS 淺綠線→E8 Phra Khanong 1 號出口・約 1 小時 30 分",0],
-["f","17:30","晚餐 Phed Mark 打拋豬肉飯","10:00–19:00・免訂位，建議早到・備案 TamTam 10:00–22:00","Phed Mark Sukhumvit Bangkok","","飯店步行約 15 分（或 BTS E7 Ekkamai 2 號出口步行 5 分）",1],
-["m","18:45","美甲 Nail it! Tokyo","10:00–21:00・BTS E7 Ekkamai 站內（先美甲再按摩）","Nail it Tokyo Ekkamai BTS Bangkok","","步行約 5 分",1],
-["m","20:30","按摩 Health Land（Ekkamai）","9:00–23:00・可預約 MuvMi 電動嘟嘟車","Health Land Ekkamai Bangkok","","步行約 15 分（或 MuvMi）",1]]},
+["f","17:30","晚餐 Nai Uan Yentafo Sukhumvit 79（必比登）","10:00–22:00・粉紅釀豆腐粿條 Yentafo・1, 9 Sukhumvit 79 Alley","Nai Uan Yentafo Sukhumvit 79 Bangkok","","BTS E8→E9 On Nut，再步行約 10 分(估)",0],
+["m","18:30","On Nut 站美甲一條街","BTS On Nut 站周邊美甲店，現場挑選店家・營業時間請以各店為準","BTS On Nut Station Exit 3 Bangkok","","步行(估)",1],
+["m","20:00","按摩 Tree 2 Massage","10:00–23:30・安努按摩一條街・79 Sukhumvit Rd","Tree 2 Massage Sukhumvit Bangkok","","步行(估)",1],
+["n","21:30","回飯店","步行至 BTS On Nut 站，搭 BTS 回 E8 Phra Khanong，約 20 分(估)","BTS On Nut Station Bangkok","","步行約 10 分(估)，導航到 BTS On Nut 站",1]]},
 {d:"12/20",w:"日",t:"女王們購物日",wx:[32,23,10],o:"好走的鞋、防曬；商場冷氣強可帶薄外套",r:"恰圖恰縮短，提早到 Central World 或 JJ Mall 室內逛。",s:[
 ["h","08:00","飯店早餐","Jasmine Resort Hotel",H,"","",0],
 ["s","09:00","恰圖恰假日市集","六日 9:00–18:00・停留約 3 小時(估)・MRT BL12 甘烹碧站 2 號出口／BTS N8 蒙奇站 1 號出口","Chatuchak Weekend Market Bangkok","必去","BTS E8→N8 Mo Chit・約 35 分(估)",0],
@@ -64,7 +65,7 @@ D=[{d:"12/19",w:"六",t:"曼谷我們來了",wx:[32,23,10],o:"輕薄透氣衣物
 ["f","17:00","晚餐 ICS 美食街","Lotus's Eatery 9:00–21:00：1F 火山排骨(大豐 Taihou)、3F 船麵(Victory Monument Boat Noodles)、4F 脆皮燒肉(Damnoen 粿汁)","Lotus's Eatery ICS Bangkok","","步行",1],
 ["b","18:00","ICONSIAM 暹羅天地","G 樓水上市場 SOOK SIAM：古法泡法老爺爺泰奶、Pang Cha 珍珠泰奶剉冰(連六年米其林推薦・室內櫃位 111 號)、斑斕蛋糕・7 樓泰國最大河景星巴克、泡泡瑪特","ICONSIAM Bangkok","必去","經聯通道步行",1],
 ["s","20:00","ICONSIAM 燈光水舞秀","正門口戶外河濱公園（River Park）廣場，表定每晚 19:00／20:00／21:00，可選一場","ICONSIAM River Park Bangkok","","步行",1],
-["h","20:30","回飯店","搭 BTS 回 E8 Phra Khanong（約 60 分，估）",H,"","搭 BTS・約 60 分(估)",0]
+["n","20:30","回飯店","搭 BTS 回 E8 Phra Khanong（約 60 分，估）",H,"","搭 BTS・約 60 分(估)",0]
 ]},
 {d:"12/22",w:"二",t:"文青復古老街＋米其林美食",wx:[32,23,10],o:"好走的鞋、帽子；老街多走路",r:"嵩越路縮短，改逛唐人街室內店家、暹羅商圈。<br><b>備案：暹羅廣場／Sanctuary Bangkok</b><br>體力允許再加碼：暹羅廣場，或 Sanctuary Bangkok 高空夜景酒吧 17:00–01:00（InterContinental Bangkok Sukhumvit 34 樓・BTS E6 Thong Lo 3 號出口步行約 10 分）<br><a class='bt' style='min-height:36px;margin-top:6px' target='_blank' href='{HOTEL}'>回飯店路線導航</a>",s:[
 ["h","08:00","飯店早餐","Jasmine Resort Hotel",H,"","",0],
@@ -75,14 +76,13 @@ D=[{d:"12/19",w:"六",t:"曼谷我們來了",wx:[32,23,10],o:"輕薄透氣衣物
 ["m","14:30","按摩 Lek Massage（Chinatown）","約 2 小時(估)・269-271 Yaowarat Road，Lotus 超市前，MRT Wat Mangkon 步行約 5 分・營業時間請以 Google 地圖為準","Lek Massage Chinatown 269 Yaowarat Road Bangkok","","同在唐人街，步行約 10 分(估)",1],
 ["h","17:15","QueQ 取號提醒","抵達朱拉隆功周邊後，先用 QueQ App 為 Jeh O Chula、Nueng Nom Nua 取號排隊（需人或手機在一定範圍內才能送出）","National Stadium BTS Bangkok","","搭 MRT／MuvMi 前往朱拉隆功，約 30–40 分(估)，再步行至 W1 National Stadium 周邊",0],
 ["f","17:30","朱拉隆功美食夜市","建議順序（由北往南）：陳瑞興鴨肉麵 10:30–19:30 → Jeh O Chula 媽媽麵(QueQ 取號) → Everyday Thai Tea → HAAB → Nueng Nom Nua(QueQ 取號) → Louis vanich","Banthat Thong Road Bangkok","","",0,CU],
-["h","20:00","回飯店","BTS W1 National Stadium→CEN 暹羅轉 BTS 淺綠線→E8 Phra Khanong，約 30–40 分(估)",H,"","",0,{h:1}]]},
-{d:"12/23",w:"三",t:"隨心隨性的終極巡禮",wx:[32,23,10],o:"輕便衣物，行李先整理好",r:"皆為室內行程，不變。",s:[
+["n","20:00","回飯店","BTS W1 National Stadium→CEN 暹羅轉 BTS 淺綠線→E8 Phra Khanong，約 30–40 分(估)",H,"","",0,{h:1}]]},
+{d:"12/23",w:"三",t:"隨心隨性的終極巡禮",wx:[32,23,10],o:"輕便衣物，行李先整理好",r:"原行程備案：<br>按摩 Tree 2 Massage 10:00–23:30 <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Tree 2 Massage Sukhumvit Bangkok}'>地圖</a><br>午餐 Nai Uan Yentafo 10:00–22:00 <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Nai Uan Yentafo Sukhumvit 79 Bangkok}'>地圖</a><br>按摩 Nirvana Treats Bangkok Massage 9:00–01:00（RAWR Cafe 步行約 8 分、飯店步行約 10 分） <a class='bt' style='min-height:36px;margin:2px 0' target='_blank' href='{MAP:Nirvana Treats Bangkok Massage Phra Khanong}'>地圖</a>",s:[
 ["h","08:00","早餐與寄放行李","退房 12:00・早餐後先請櫃台寄放行李",H,"","",0],
-["b","09:15","蓮花超市 Lotus's Sukhumvit 50","6:00–24:00・BTS E9 安努站 2 號出口・當地人常逛的超市・可退稅：認 Tax Refund 標示・備案：RAWR Cafe 10:00–18:00(飯店步行約 8 分)、Nirvana Treats Bangkok Massage 9:00–01:00(咖啡廳步行約 8 分)","Lotus's Sukhumvit 50 Bangkok","","BTS E8→E9 On Nut・約 5 分(估)",0],
-["m","10:30","按摩 Tree 2 Massage","10:00–23:30・安努按摩一條街・超市 2 樓連通道穿過 BTS 1 號出口，經 7-11 轉入 79 巷步行約 10 分","Tree 2 Massage Sukhumvit Bangkok","","步行約 10 分",1],
-["f","11:30","午餐 Nai Uan Yentafo（必比登）","10:00–22:00・粉紅釀豆腐粿條・備案：機場 Magic 平價餐廳(1 樓 Gate 8 旁)、機場 Miracle 貴賓室","Nai Uan Yentafo Sukhumvit 79 Bangkok","","步行約 1 分",1],
-["h","12:30","回飯店取行李","搭 BTS 回飯店約 20 分",H,"","BTS 回 E8・約 20 分",0],
-["h","13:00","飯店出發前往機場","預計 14:30 抵達機場(估)",H,"","",0],
+["b","09:15","蓮花超市 Lotus's Sukhumvit 50（二選一）","6:00–24:00・BTS E9 安努站 2 號出口・當地人常逛的超市・可退稅：認 Tax Refund 標示","Lotus's Sukhumvit 50 Bangkok","","BTS E8→E9 On Nut・約 5 分(估)",0],
+["f","10:00","或 RAWR Cafe 森林系打卡咖啡廳（二選一）","10:00–18:00・飯店步行約 8 分・46/2 Sukhumvit 46 Alley","RAWR Cafe Sukhumvit 46 Alley Bangkok","","飯店步行約 8 分(估)",1,0,H],
+["h","12:30","回飯店取行李","取回櫃台寄放的行李・蓮花超市搭 BTS E9→E8 約 5 分、RAWR Cafe 步行約 8 分(估)",H,"","",0],
+["h","13:00","飯店出發前往機場","預計 14:30 抵達機場(估)・午餐：機場 Miracle 貴賓室 或 機場 Magic 餐廳(1 樓 Gate 8 旁)",H,"","",0],
 ["h","17:40","JX746 起飛","22:30 抵達桃園 T2","Suvarnabhumi Airport","","",0]]}],
 EM=[["觀光警察","1155"],["泰國警察","191"],["醫療救援","1669"],["外交部旅外緊急專線(出發前請再核對)","+886800085095"]],
 RS=["Savoey 上味泰餐館","Jeh O Chula 媽媽麵","Nueng Nom Nua"],
@@ -90,7 +90,7 @@ TD=["確認護照效期","TDAC電子入境申報(出發前72小時)","準備 eSI
 PK=["帶 JCB 信用卡","帶一張 Visa 或 Master 卡","等值2萬泰銖","護照、機票","充電器與行動電源","防曬與帽子","薄外套(冷氣)","長褲／過膝裙(寺廟)","好走的鞋"];
 const G="https://www.google.com/maps/",E=encodeURIComponent,mp=q=>G+"search/?api=1&query="+E(q),
 nv=(o,d,m)=>G+"dir/?api=1&origin="+E(o)+"&destination="+E(d)+"&travelmode="+m,
-TY={s:"景點",f:"美食",b:"購物",m:"按摩休息",h:"機場／飯店"},
+TY={s:"景點",f:"美食",b:"購物",m:"按摩休息",h:"機場／飯店",n:""},
 ic=p=>'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>',
 NV=[["總覽",'<circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/>'],["每日行程",'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'],["行前清單",'<path d="M5 12l4 4 10-10"/>'],["住宿速查",'<path d="M3 18V8M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/>']];
 const SUN=ic('<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>');
@@ -103,7 +103,7 @@ function go(n,up){cur=n;for(let i=0;i<4;i++){$("t"+i).hidden=i!=n}$("nv").innerH
 const bk=t=>new Date(t+252e5),pad=n=>String(n).padStart(2,"0"),
 nowT=()=>Date.now();
 function tick(){const t=nowT(),DEP=Date.parse("2026-12-19T09:50:00+08:00"),END=Date.parse("2026-12-23T22:30:00+08:00");let h;
-if(t<DEP){const m=Math.floor((DEP-t)/6e4);h=`<b style="font-size:20px">距離出發還有 ${Math.floor(m/1440)} 天 ${Math.floor(m%1440/60)} 小時</b><br><small>12/19 09:50 桃園 T2 起飛・07:00 星宇櫃台集合</small>`}
+if(t<DEP){const m=Math.floor((DEP-t)/6e4);h=`<b style="font-size:20px">距離出發還有 ${Math.floor(m/1440)} 天 ${Math.floor(m%1440/60)} 小時</b><br><small>12/19 09:50 桃園 T2 起飛・07:30 星宇櫃台集合</small>`}
 else if(t>END)h="<b>旅程結束，歡迎回家！</b>";
 else{const b=bk(t),dd=Math.min(4,Math.max(0,b.getUTCDate()-19)),hm=pad(b.getUTCHours())+":"+pad(b.getUTCMinutes()),n=D[dd].s.find(x=>x[1]>hm);
 h=`<b style="font-size:20px">旅行第 ${dd+1} 天</b><br>${n?`下一個行程 ${n[1]}｜${n[2]}`:"今日行程已結束，好好休息"}`}
@@ -118,9 +118,9 @@ function dyR(){const d=D[day];$("t1").innerHTML=`<div class="dy">${D.map((x,i)=>
 <div class="bar"><span>${SUN} ${d.wx[0]}°/${d.wx[1]}° 降雨 ${d.wx[2]}%<small>（示範）</small></span>
 <span style="flex-basis:100%;font-size:14px">${d.o}・今日 ฿${sum(day)}</span></div>
 <div class="row"><button class="${rain?"":"on"}" onclick="rain=0;dyR()">晴天行程</button><button class="${rain?"on":""}" onclick="rain=1;dyR()">雨天方案</button></div>
-<h2>${d.d} ${d.t}</h2>${rain?`<div class="c bd"><b>雨天替代（建議草稿）</b><br>${d.r.replace("{HOTEL}",nv("",H,"transit"))}</div>`:""}
-${d.s.map((x,k)=>{const L=k&&x[6]?`<div class="lg">${x[7]?"🚶":"🚇"} ${x[6]}<br><a class="bt" style="min-height:36px;margin-top:4px" target="_blank" href="${nv(d.s[k-1][4],x[4],x[7]?"walking":"transit")}">${x[7]?"步行導航":"路線導航"}</a></div>`:"";
-return L+`<div class="c k ${x[0]}" style="--i:${k}"><b>${x[1]}(估)</b> ${x[2]} <span class="tg e">${TY[x[0]]}</span>${x[5]?`<span class="tg r">${x[5]}</span>`:""}<br><small>${x[3]}${x[0]=="b"&&!x[3].includes("可退稅")?"・可退稅：認 Tax Refund 標示":""}</small>${CTR(x)}
+<h2>${d.d} ${d.t}</h2>${rain?`<div class="c bd"><b>雨天替代（建議草稿）</b><br>${d.r.replace("{HOTEL}",nv("",H,"transit")).replace(/\{MAP:([^}]+)\}/g,(m,q)=>mp(q))}</div>`:""}
+${d.s.map((x,k)=>{const L=k&&x[6]?`<div class="lg">${x[7]?"🚶":"🚇"} ${x[6]}<br><a class="bt" style="min-height:36px;margin-top:4px" target="_blank" href="${nv(x[9]||d.s[k-1][4],x[4],x[7]?"walking":"transit")}">${x[7]?"步行導航":"路線導航"}</a></div>`:"";
+return L+`<div class="c k ${x[0]}" style="--i:${k}"><b>${x[1]}(估)</b> ${x[2]} ${TY[x[0]]?`<span class="tg e">${TY[x[0]]}</span>`:""}${x[5]?`<span class="tg r">${x[5]}</span>`:""}<br><small>${x[3]}${x[0]=="b"&&!x[3].includes("可退稅")?"・可退稅：認 Tax Refund 標示":""}</small>${CTR(x)}
 ${x[8]?"":`<div style="margin-top:6px;text-align:right"><a class="bt" href="${mp(x[4])}" target="_blank">地圖</a></div>`}</div>`}).join("")}
 <div class="c"><b>今日花費</b><div class="row"><span>匯率 1 泰銖 =</span><input type="number" step="0.01" value="${S.rate}" onchange="S.rate=+this.value||1;sv();dyR()" style="width:90px"><span>新台幣</span></div>
 ${S.ex[day].map((e,i)=>`<div class="row"><span>${e[0]} ฿${e[1]}（NT$${(e[1]*S.rate).toFixed(0)}）</span><button onclick="S.ex[${day}].splice(${i},1);sv();dyR()">刪</button></div>`).join("")}
